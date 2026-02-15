@@ -1,0 +1,13 @@
+Product,Category,Stock_Units,Unit Price,Cost_Price,Sales_Last30Days,Rating,Reorder_Level
+Laptop Pro 15,Electronics,145,1299,820,58,4.7,20
+Wireless Mouse,Electronics,480,39,15,210,4.4,50
+Standing Desk,Furniture,62,549,290,24,4.6,10
+Ergonomic Chair,Furniture,88,399,195,41,4.8,15
+USB-C Hub,Electronics,320,49,18,185,4.3,60
+Desk Lamp LED,Furniture,215,79,32,97,4.5,30
+Mechanical Keyboard,Electronics,174,129,55,112,4.7,25
+Monitor 27inch,Electronics,93,449,265,67,4.6,15
+Notebook Set,Stationery,560,19,6,320,4.2,100
+Webcam HD,Electronics,201,89,38,143,4.4,40
+Cable Organizer,Stationery,390,14,4,275,4.1,80
+Whiteboard,Furniture,47,199,95,18,4.5,10
